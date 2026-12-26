@@ -12,7 +12,7 @@
 ### 🌟 About Me
 
 - 🌱 Currently diving deep into **Machine Learning & AI**
-- 👨‍💻 Check out my work: **[My Portfolio](https://syahruljayportfolio.vercel.app/)**
+- 👨‍💻 Check out my work: **[My Portfolio](https://codewithjay.my.id)**
 - 💬 Ask me about **React, Express, TypeScript, or anything tech!**
 - 📫 Reach me at: **syahruljaylani73@gmail.com**
 - ⚡ Fun fact: I turn coffee into code ☕ → 💻
